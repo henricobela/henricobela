@@ -1,87 +1,43 @@
-<img src="https://www.edureka.co/blog/wp-content/uploads/2018/09/shutterstock_725383498.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+# Henrico Nardelli Bela
 
-<p align="left"> 
-  <strong><bold>☠️ Welcome to my world! ☠️<bold></strong>    
-  
-  Currently studying Data Science frameworks and languages (Python, Deep Learning, Machine Learning, TensorFlow, Keras, and more!).
-  
-</p>
- 
-```python
-#about me
-from datetime import datetime
+**Data Analyst — Data Governance & AI @ Banco Daycoval**
 
-def henrico() -> list:
-    born = 1996
-    now = datetime.now()
-    age = now.year - born
-    me = {
-          "name": "Henrico Nardelli Bela",
-          "age": age,
-          "hobbies": ["Programming", "Cinema", 
-                      "TV Shows", "Games"]
-        }
+I work at the intersection of data, artificial intelligence and governance in the banking sector: evaluating AI platforms, supporting model approval processes, and helping teams adopt GenAI with cost visibility and control.
 
-    return me.values()
-    
-name, age, hobbies = henrico()
-print(f"Name: {name}\nAge: {age}\nHobbies: {hobbies}")
-```
-  
-    
-<p align="left">
-  <strong><bold>🚀 My knowledge ↴<bold></strong>
-  
+- 🤖 **Generative AI** — 3 years working with GenAI/LLM applications
+- ☁️ **Cloud AI platforms** — AWS SageMaker (1 year) · Google Vertex AI (1 year) · Microsoft Azure
+- 🏛️ **AI governance** — platform evaluation, model approval and responsible adoption in a regulated environment
+- 🎓 **Background** — Tecnólogo em Inteligência Artificial (FIAP) · Bacharel em Sistemas de Informação (Anhanguera)
 
-  
-<img src="https://img.shields.io/badge/-Python-black?logo=Python"> <img src="https://img.shields.io/badge/-TensorFlow-black?logo=TensorFlow"> <img src="https://img.shields.io/badge/-scikit learn-black?logo=scikit learn"> <img src="https://img.shields.io/badge/-pandas-black?logo=pandas"> <img src="https://img.shields.io/badge/-PyCharm-black?logo=PyCharm">
-<img src="https://img.shields.io/badge/-R-black?logo=R"> <img src="https://img.shields.io/badge/-Git-black?logo=Git"> <img src="https://img.shields.io/badge/-Google Colab-black?logo=Google Colab"> <img src="https://img.shields.io/badge/-Jupyter-black?logo=Jupyter">
-  
-  <img src="https://img.shields.io/badge/-Microsoft Azure-black?logo=Microsoft Azure"> - Machine Learn Studio, chatbots e criação de VM's
-  
-  <img src="https://img.shields.io/badge/-Amazon AWS-black?logo=Amazon AWS"> - Sagemaker, chatbots, VM's
-    
-  <img src="https://img.shields.io/badge/-Google Cloud-black?logo=Google Cloud"> - Google Cloud Platform - Vertex AI
-  
-</p>
-   
-    
+## Stack
 
-  <strong><bold>📙 Studying ↴<bold></strong>
-               
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="50" height="50"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50" height="50"/>
-          
-          
+![Python](https://img.shields.io/badge/-Python-black?logo=Python&logoColor=white)
+![pandas](https://img.shields.io/badge/-pandas-black?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-black?logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-black?logo=tensorflow&logoColor=white)
+![Jupyter](https://img.shields.io/badge/-Jupyter-black?logo=jupyter&logoColor=white)
+![AWS SageMaker](https://img.shields.io/badge/-AWS%20SageMaker-black?logo=amazonaws&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/-Vertex%20AI-black?logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/-Microsoft%20Azure-black?logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-black?logo=git&logoColor=white)
 
-                                                                                                                           
-                                                                                                                           
+## Featured projects
 
-<p align="left">
-   <strong><bold>📞 Reach out ↴<bold></strong>
-</p>
+- **[pos-machine-learning-engineering](https://github.com/henricobela/pos-machine-learning-engineering)** — machine learning engineering studies and projects
+- **[finance-app](https://github.com/henricobela/finance-app)** — personal finance application
+- **[henricobela.github.io](https://henricobela.github.io)** — portfolio and CV
 
-<p align="left">
-  <a href="https://mail.google.com/mail/u/henrico.developer@gmail.com" alt="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-black?logo=Gmail" /></a>
+## Reach out
 
-  <a href="https://www.linkedin.com/in/henricobela/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-LinkedIn-black?logo=LinkedIn" /></a> 
-
-  <a href="https://api.whatsapp.com/send?phone=5511990044861" alt="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-black?logo=WhatsApp">
-
-   <a href="https://www.instagram.com/henricobela/">
-  <img src="https://img.shields.io/badge/-Instagram-black?logo=Instagram">
-
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-black?logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/henricobela/)
+[![Gmail](https://img.shields.io/badge/-Gmail-black?logo=Gmail&logoColor=white)](mailto:henrico.developer@gmail.com)
+[![Instagram](https://img.shields.io/badge/-Instagram-black?logo=Instagram&logoColor=white)](https://www.instagram.com/henricobela/)
 
 ![Snake animation](https://github.com/henricobela/henricobela/blob/output/github-contribution-grid-snake.svg)
 
-
-
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=henricobela&theme=github_dark&show_icons=true" />
+  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api?username=henricobela&theme=github_dark&show_icons=true" />
 </a>
 <a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=henricobela&theme=github_dark&show_icons=true&layout=compact&langs_count=8&card_width=320" />
+  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=henricobela&theme=github_dark&show_icons=true&layout=compact&langs_count=8&card_width=320" />
 </a>
